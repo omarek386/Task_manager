@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:21384A,55:396685,100:79ADAD&height=220&section=header&text=Task%20Manager&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Android%20Jetpack%20Compose%20Task%20Completion%20UI&descSize=18&descAlignY=58&descColor=E2F1F1" alt="Task Manager Header Banner" width="100%" />
+<img src="assets/banner.svg" alt="Task Manager Header Banner" width="100%" />
 
 <br />
 
@@ -187,5 +187,5 @@ Additional Gradle tasks:
 
 <!-- Footer Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:21384A,55:396685,100:79ADAD&height=110&section=footer" alt="Task Manager Footer Banner" width="100%" />
+  <img src="assets/footer.svg" alt="Task Manager Footer Banner" width="100%" />
 </div>
